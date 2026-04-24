@@ -1,0 +1,76 @@
+:root {
+  /* Background color */
+  --color-bg: #ff5a5f1f;
+
+  /* forside baggrund*/
+  --color-forside-baggrund: light-dark(#f8d7da, #6e3231);
+
+  /* Header background color */
+  --color-head-bg: #ff5a5f;
+
+  /* Logotype */
+  --color-logotype-bg: light-dark(#c73e42, #6e3231);
+  --color-text-logotype: #fff7e6;
+  --font-logotype-size: 1rem;
+
+  /* Global menu */
+  --color-menu-bg: light-dark(#c73e42, #6e3231);
+  /* Links */
+  --color-link-bg: #ffeaeb;
+  --color-link-hover: #f98f94;
+  --color-link-active: #ffeaeb;
+  --border-radius-links: 8px;
+
+  /* Headlines (size)*/
+  --font-h1-size: 2rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1rem;
+
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --font-sub1-size: 1rem;
+
+  /* Headlines (color) */
+  --color-headline-bg: light-dark(#e07a73, #363a40);
+
+  /* Tekst */
+  --color-text: #2b2b2b;
+  --color-text-inverted: #fff7e6;
+
+  /* Andet tekst */
+  --followup-text-size: 1.2rem;
+
+  /*  Margins */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 8px;
+
+  /* Cards */
+  --color-card-bg-1: light-dark(#ffebeb, #6e3231);
+  --color-card-bg-2: light-dark(#fff8e0, #6e3231);
+  --color-card-bg-inverted: #ff4d6d;
+  --color-cta-card-bg: #ffffff;
+  --color-cta-card-bg-inverted: #2f2e23;
+  --color-card-border: #f28b82;
+
+  /* artikel baggrund*/
+  --article-background-color: light-dark(#f98f94, #6e3231);
+  --artikelopen-baggrund: light-dark(beige, rgb(52, 52, 52));
+
+  /* Fonts & font weights*/
+  .bangers-regular {
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+  --font-family-overskrifter: "Bangers";
+  --font-family-sans: ui-sans-serif;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 300;
+  --font-weight-light: 200;
+
+  /* Infographics background colors*/
+  --color-info-bg: light-dark(white, #262930);
+}

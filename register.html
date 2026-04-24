@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Manrope:wght@200..800&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon1.webp">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logobaggrund">
+        <a class="logo-btn" href="index.html">
+          <img class="logo" src="img/logo.webp" alt="logo"></a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+        <li><button id="dark-btn">Dark-mode</button></li>
+      </ul>
+
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+
+  </header>
+
+  <main>
+    <h1>Tilmed dig og få besked når Gammelknas er tilbage på markedet</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <form>
+
+          <h2>Udfyld formularen her:</h2>
+
+
+
+          <fieldset>
+            <legend>
+              <h3>Hvilken løsning er bedst? (Vælg mindst 1)</h3>
+            </legend>
+
+            <label for="Salami">
+              <input name="løsning" value="salami" type="checkbox" id="Salami">
+              Salamien </label>
+
+            <label for="ost">
+              <input name="løsning" value="ost" type="checkbox" id="ost">
+              Anden ost
+            </label>
+
+            <label for="Kaffen">
+              <input name="løsning" value="Kaffen" type="checkbox" id="Kaffen">
+              Kaffen
+            </label>
+          </fieldset>
+
+
+          <fieldset>
+            <legend>
+              <h3>Gammelknas eller vesterhavsost?</h3>
+            </legend>
+
+            <label for="Vesterhavsost">
+              <input name="valg" value="Vesterhavsost" type="radio" id="Vesterhavsost">
+              Vesterhavsost
+            </label>
+
+            <label for="Gammelknas">
+              <input name="valg" value="Gammelknas" type="radio" id="Gammelknas">
+              Gammelknas
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <label for="navn">Fulde navn:</label>
+            <input type="text" id="navn" name="navn" />
+            <p class="error-message">Udfyld feltet</p>
+          </fieldset>
+
+          <fieldset>
+            <label for="age">Alder:</label>
+            <input type="number" id="alder" name="alder" min="3" max="100">
+            <p class="error-message">Udfyld feltet</p>
+          </fieldset>
+
+          <fieldset>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" />
+            <p class="error-message">Udfyld feltet</p>
+          </fieldset>
+
+
+          <label for="terms">
+            <input type="checkbox" id="terms" name="accept_terms" value="yes" />
+            Accept terms
+          </label>
+
+          <button class="tilmeld">Tilmeld dig</button>
+        </form>
+
+
+      </article>
+      <form id="webform"></form>
+    </section>
+
+
+
+
+
+    <section id="form-summary">
+      <h2>Angivne oplysninger</h2>
+
+      <div>
+        <p>Navn: <span id="first_output"></span></p>
+        <p>Alder: <span id="alder_output"></span></p>
+        <p>Email: <span id="email_output"></span></p>
+        <p>Løsning: <span id="løsning_output"></span></p>
+        <p>Favorit-ost: <span id="ost_output"></span></p>
+        <p>Terms accepted: <span id="terms_output"></span></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/darkmode.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

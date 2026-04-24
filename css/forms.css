@@ -1,0 +1,120 @@
+#webform {
+  background-color: var(--form-background-color);
+}
+
+#form-section {
+  width: 600px;
+}
+
+#form-summary h2 {
+  font-size: 1.5rem;
+  line-height: 3rem;
+  text-align: center;
+  background-color: var(--headline-bg-color-inverted);
+  color: var(--headline-color-inverted);
+  padding-block: 5px;
+  margin-bottom: 5px;
+}
+#form-summary h3 {
+  font-size: 0.8rem;
+  line-height: 0.8rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 0;
+}
+#form-summary > *:not(:first-child) {
+  margin: 0 clamp(1rem, 10%, 7rem);
+}
+#form-summary p {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin: 0 0 1.2rem 0;
+  padding: 0;
+}
+
+/********** styling af form ****************/
+
+#form-info {
+  background-color: var(--color-info-bg);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 24px rgba(93, 64, 55, 0.15);
+  border-radius: 8px;
+  padding: 24px;
+
+  align-items: center;
+  margin-left: 130px;
+  width: 800px;
+}
+
+#form-summary {
+  width: 400px;
+  height: 400px;
+  background-color: var(--color-info-bg);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 24px rgba(93, 64, 55, 0.15);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+form {
+  accent-color: blue;
+  display: grid;
+  gap: 20px;
+}
+
+fieldset {
+  display: grid;
+  gap: 10px;
+  padding: 5px;
+  border: none; /*fjerner stregen rundt om*/
+}
+
+input {
+  border: 1px solid blue;
+  box-shadow: 1px 1px 1px;
+  padding: 1px;
+  background-color: #ffe2e8;
+}
+
+#alder {
+  width: 40px;
+  height: 20px;
+}
+
+#navn {
+  width: 300px;
+  height: 20px;
+}
+
+#email {
+  width: 300px;
+  height: 20px;
+}
+
+/* styling af knap*/
+button {
+  background-color: #f391a0;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid black;
+}
+/* kun tilmeld knap*/
+.tilmeld {
+  width: 150px;
+  height: 30px;
+}
+
+/* hover- og active effekt på knap */
+button:hover {
+  background: #f97a8d;
+}
+
+button:active {
+  scale: 0.98;
+}
+
+.error-message {
+  color: red;
+}
